@@ -1,7 +1,5 @@
 # New Year Navigator
 
-# New Year Navigator 🎉
-
 ## Project Overview
 
 New Year Navigator is a Python-based console application designed to help users reflect on the past year, organise personal goals and prepare for the New Year.
