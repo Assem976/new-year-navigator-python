@@ -1,2 +1,2 @@
-# -new-year-navigator-python
+# New Year Navigator
 An interactive Python application for New Year planning and reflection.
